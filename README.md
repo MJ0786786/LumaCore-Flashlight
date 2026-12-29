@@ -1,12 +1,5 @@
 # LumaCore-Flashlight
-# LumaCore Flashlight
 
-**Precision Illumination. Anywhere.**
-
-[https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024--35]-2589FF?style=flat-square&logo=android)
-[https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin]
-[https://img.shields.io/badge/UI-Jetpack%20Compose%20%2B%20Material%203-34A853?style=flat-square]
-[https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero%20Tracking-FFC83D?style=flat-square]
 
 LumaCore is an original, lightweight, offline-first Android flashlight and multi-mode lighting app built with **Kotlin**, **Jetpack Compose**, **Material 3**, **CameraManager API**, **Preferences DataStore**, and an Android 14+ **Foreground Service**.
 
